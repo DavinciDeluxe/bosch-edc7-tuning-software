@@ -12,7 +12,7 @@
     "https://www.davincideluxe.it/bosch-edc7-tuning-software",
     "https://www.aesoftech.eu/bosch-edc7-tuning-software"
   ],
-  "matched_variants_count": 59,
+  "matched_variants_count": 47,
   "brands": {
     "MITSUBISHI": [
       "EDC7C4"
@@ -20,9 +20,6 @@
     "AGRALE": [
       "EDC7UC3",
       "EDC7UC31-14"
-    ],
-    "AHWI": [
-      "EDC7UC31-12"
     ],
     "CASE IH": [
       "EDC7",
@@ -52,13 +49,9 @@
       "EDC7U31",
       "EDC7UC31-13"
     ],
-    "DAF CF65": [
-      "EDC7C1"
-    ],
     "DAF": [
       "EDC7",
       "EDC7C1",
-      "EDC7C3",
       "EDC7C32"
     ],
     "FORD TRUCKS": [
@@ -79,23 +72,14 @@
       "EDC7U31",
       "EDC7UC31-13"
     ],
-    "IVECO EUROCARGO": [
-      "EDC7C1"
-    ],
     "MAN TRUCKS": [
       "EDC7",
       "EDC7C1",
       "EDC7C3-6",
       "EDC7C32"
     ],
-    "MASSEY FERGUSON": [
-      "EDC7UC31"
-    ],
     "MITSUBISHI FUSO": [
       "EDC7C4"
-    ],
-    "UD TRUCKS": [
-      "EDC7UC31"
     ],
     "SCANIA": [
       "EDC7C32"
@@ -104,23 +88,7 @@
       "EDC7UC31"
     ],
     "VOLVO TRUCKS": [
-      "EDC7",
-      "EDC7C1-C2",
-      "EDC7UC31"
-    ],
-    "VALTRA A83-SERIES": [
-      "EDC7UC31"
-    ],
-    "VALTRA A83": [
-      "EDC7UC31"
-    ],
-    "VALTRA N111": [
-      "EDC7UC31"
-    ],
-    "VALTRA P191": [
-      "EDC7UC31"
-    ],
-    "VALTRA T151": [
+      "EDC7C1",
       "EDC7UC31"
     ],
     "VERMEER": [
