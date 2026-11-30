@@ -12,7 +12,7 @@
     "https://www.davincideluxe.it/bosch-edc7-tuning-software",
     "https://www.aesoftech.eu/bosch-edc7-tuning-software"
   ],
-  "matched_variants_count": 47,
+  "matched_variants_count": 49,
   "brands": {
     "MITSUBISHI": [
       "EDC7C4"
@@ -62,6 +62,9 @@
       "EDC7",
       "EDC7UC31-EDC16U40"
     ],
+    "IRISBUS": [
+      "EDC7C1"
+    ],
     "INTERNATIONAL": [
       "EDC7C32"
     ],
@@ -71,6 +74,9 @@
       "EDC7U1",
       "EDC7U31",
       "EDC7UC31-13"
+    ],
+    "KOBELCO": [
+      "EDC7C1"
     ],
     "MAN TRUCKS": [
       "EDC7",
