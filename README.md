@@ -22,7 +22,9 @@
 | **FENDT** | 2 | `EDC7`, `EDC7UC31-EDC16U40` |
 | **VOLVO TRUCKS** | 2 | `EDC7C1`, `EDC7UC31` |
 | **MITSUBISHI** | 1 | `EDC7C4` |
+| **IRISBUS** | 1 | `EDC7C1` |
 | **INTERNATIONAL** | 1 | `EDC7C32` |
+| **KOBELCO** | 1 | `EDC7C1` |
 | **MITSUBISHI FUSO** | 1 | `EDC7C4` |
 | **SCANIA** | 1 | `EDC7C32` |
 | **VALTRA** | 1 | `EDC7UC31` |
